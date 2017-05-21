@@ -1,2 +1,2 @@
 * OpenPlatform (https://openlibrary.org/developers/api)
-* OpenLibrary ( http://openlibrary.org )
+* OpenLibrary (http://openlibrary.org)
